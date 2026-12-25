@@ -1,0 +1,7 @@
+{
+  "key.snaplook.look": "Hold to Look (Third Person)",
+  "snaplook.setting.glide": "Smooth Glide",
+  "snaplook.setting.glide.tooltip": "Glide the camera out and back instead of switching instantly.",
+  "snaplook.setting.glide_time": "Glide Time (s)",
+  "snaplook.setting.glide_time.tooltip": "Seconds the camera takes to move out, and to come back."
+}

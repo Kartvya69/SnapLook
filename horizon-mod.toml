@@ -1,0 +1,15 @@
+id = "snaplook"
+name = "SnapLook"
+version = "0.1.0"
+description = "Hold a key to glide out to third person; let go to glide back."
+authors = ["Kartvya69"]
+license = "MIT"
+homepage = "https://github.com/Kartvya69/SnapLook"
+issues = "https://github.com/Kartvya69/SnapLook/issues"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "07039654ef4b2e2b5a9a8b1b7bfc1f65c61a3266341c223f8ae0380026e5254925182ae3efaa980f4ffecee76a893c044d16783d7d016f35025c02d5bdbf291a"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
