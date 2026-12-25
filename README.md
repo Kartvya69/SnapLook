@@ -1,4 +1,4 @@
-# SnapLook
+# <img src="icon.svg" width="48" alt=""> SnapLook
 
 A client mod for [Horizon](https://playhorizon.dev): **hold V** to glide out to the third-person back view, let go to
 glide back. It is F5's view, only quicker.

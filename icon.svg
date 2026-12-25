@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>SnapLook</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2f77"/>
+      <stop offset="1" stop-color="#4f8fe8"/>
+    </linearGradient>
+    <clipPath id="tile">
+      <rect width="512" height="512" rx="96"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tile)">
+    <rect width="512" height="512" fill="url(#sky)"/>
+    <rect y="372" width="512" height="140" fill="#2f9e6e"/>
+    <rect y="372" width="512" height="16" fill="#57c78f"/>
+  </g>
+
+  <!-- Viewfinder corners -->
+  <g fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 140V84a28 28 0 0 1 28-28h56"/>
+    <path d="M372 56h56a28 28 0 0 1 28 28v56"/>
+    <path d="M140 456H84a28 28 0 0 1-28-28v-56"/>
+  </g>
+
+  <!-- A blocky figure seen from behind -->
+  <ellipse cx="236" cy="420" rx="92" ry="18" fill="#000000" opacity="0.25"/>
+  <rect x="190" y="104" width="92" height="88" rx="10" fill="#ff8a3d"/>
+  <rect x="204" y="170" width="64" height="22" fill="#f4c7a1"/>
+  <rect x="182" y="196" width="108" height="124" rx="8" fill="#ffd23f"/>
+  <rect x="142" y="196" width="36" height="120" rx="8" fill="#e8b52a"/>
+  <rect x="294" y="196" width="36" height="120" rx="8" fill="#e8b52a"/>
+  <rect x="188" y="320" width="46" height="100" rx="6" fill="#34305c"/>
+  <rect x="238" y="320" width="46" height="100" rx="6" fill="#2a2650"/>
+
+  <!-- The key to hold -->
+  <rect x="324" y="338" width="150" height="150" rx="30" fill="#1c1f3f"/>
+  <rect x="324" y="324" width="150" height="150" rx="30" fill="#ffffff"/>
+  <path d="M362 364l37 70 37-70" fill="none" stroke="#1c1f3f" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

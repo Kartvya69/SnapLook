@@ -1,6 +1,6 @@
 id = "snaplook"
 name = "SnapLook"
-version = "0.1.0"
+version = "0.1.1"
 description = "Hold a key to glide out to third person; let go to glide back."
 authors = ["Kartvya69"]
 license = "MIT"
@@ -11,5 +11,5 @@ side = "client"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "07039654ef4b2e2b5a9a8b1b7bfc1f65c61a3266341c223f8ae0380026e5254925182ae3efaa980f4ffecee76a893c044d16783d7d016f35025c02d5bdbf291a"
+sha512 = "b98f33d271296cd69ba9c9a73a1c049164653d50a28e74364c4a05c325319f068030e46fa4bcf45ddbd34d2310dc4f445f1d534e663f9f9615c72c7d8ca57652"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
