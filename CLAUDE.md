@@ -61,3 +61,10 @@ folder, `minecraft/`).
 
 Set the new version in both `horizon-mod.toml` and `Cargo.toml`, and attach the `.hmod` to a GitHub release. The
 release and README name the Horizon Nightly the mod is built for.
+
+The mod is listed through `mods/snaplook.toml` in `horizon-rust/horizon-mods` (first submission: pull request 4048).
+For each update, open a pull request there that adds a `[[versions]]` record with the released file's SHA-256, points
+`source` at the new tag and links the release file in the description. Upload the exact `.hmod` you hashed, and never
+replace a published file. Validate with the `cargo-horizon-mod` revision in that repository's `.github/horizon-rev`.
+`icon.png` is rendered from `icon.svg` with `rsvg-convert -w 512 -h 512`; the registry keeps its own copy in
+`icons/snaplook.png`.
