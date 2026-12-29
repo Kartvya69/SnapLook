@@ -1,6 +1,6 @@
 [package]
 name = "snaplook"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2024"
 license = "MIT"
 
@@ -10,4 +10,4 @@ horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
 
 # The SDK build this mod is made for: `cargo horizon-mod update` moves it.
 [package.metadata.horizon]
-sdk = "0ee5716f88bfaa425dfff7755b64244b5e99f17d"
+sdk = "fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6"

@@ -5,7 +5,7 @@ glide back. It is F5's view, only quicker.
 
 ## Install
 
-Built for Horizon **Nightly 2026-12-28** ([`0ee5716`](https://github.com/horizon-rust/horizon/commit/0ee5716f88bfaa425dfff7755b64244b5e99f17d)).
+Built for Horizon **Nightly 2026-12-29** ([`fbf1ec3`](https://github.com/horizon-rust/horizon/commit/fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6)).
 
 1. Download `snaplook.hmod` from [Releases](https://github.com/Kartvya69/SnapLook/releases).
 2. Put it in the `horizon-mods/` folder of your game folder (the folder that holds `options.txt`).
@@ -40,7 +40,7 @@ SnapLook adds none of them.
 Needs Rust 1.95 or newer.
 
 ```sh
-cargo install --locked --git https://github.com/horizon-rust/horizon --rev 0ee5716f88bfaa425dfff7755b64244b5e99f17d cargo-horizon-mod
+cargo install --locked --git https://github.com/horizon-rust/horizon --rev fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6 cargo-horizon-mod
 cargo horizon-mod build --wasm   # writes target/horizon-mod/snaplook.hmod
 cargo test                       # after the first build has fetched the SDK
 ```
